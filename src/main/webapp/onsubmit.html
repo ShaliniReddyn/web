@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="text">RCB</button>
+    <div id="container"></div>
+    <div id="profile"></div>
+
+    <script>
+        let txt=document.getElementById('text');
+        txt.addEventListener('click',()=>{
+            let container=document.getElementById('container');
+            let image=document.createElement('img');
+            image.style.height='400px';
+            image.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUfpDPZ5AwBAPHlCvq7CrA4guqST4CaBAOYw&s';
+            container.append(image);
+        })
+        let cont=document.getElementById('container');
+        cont.addEventListener('click',()=>{
+            let v=document.getElementById('profile');
+            let img=document.createElement('img')
+            img.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsmcbvb3ymi9wkGj1VfpLA7sfETqBrzHfdMg&s";
+            img.style.height='400px';
+            v.append(img);
+        })
+    </script>
+</body>
+</html>
